@@ -1,0 +1,1 @@
+Disabled the Android Gradle plugin’s dependency metadata block for F-Droid builds.
