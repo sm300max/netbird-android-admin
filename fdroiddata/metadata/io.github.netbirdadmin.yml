@@ -1,0 +1,29 @@
+Categories:
+  - Connectivity
+License: AGPL-3.0-only
+AuthorName: sm300max
+SourceCode: https://github.com/sm300max/netbird-android-admin
+IssueTracker: https://github.com/sm300max/netbird-android-admin/issues
+Changelog: https://github.com/sm300max/netbird-android-admin/releases
+
+AutoName: NetBird Admin
+
+RepoType: git
+Repo: https://github.com/sm300max/netbird-android-admin.git
+Binaries: 
+  https://github.com/sm300max/netbird-android-admin/releases/download/v%v/NetBird-Admin-v%v.apk
+
+Builds:
+  - versionName: 1.0.14
+    versionCode: 16
+    commit: 2307262a34bddabb8c8d004f5fba3e49ef86134c
+    subdir: app
+    gradle:
+      - yes
+
+AllowedAPKSigningKeys: 232f3d6bd6491abf42c82eb9f4513de2c9fd81d90828eebc04321abf80131cbb
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 1.0.14
+CurrentVersionCode: 16
