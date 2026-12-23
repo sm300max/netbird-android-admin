@@ -1,0 +1,7 @@
+Manage your self-hosted NetBird network from your phone. Check which peers are online, edit access policies, manage routes and configure DNS.
+
+Enter your dashboard address and sign in on your server. The app checks the server, remembers your session and blocks navigation to other websites. It uses Android WebView to display the dashboard with mobile layouts for tables, filters and forms. You can switch servers or clear your session from the menu.
+
+Requires a standard NetBird Dashboard at the root of an HTTPS server with a trusted certificate. Sign-in must stay on the same host and port. The setup screen is in Russian. The dashboard language depends on the server.
+
+This unofficial administration tool does not establish a VPN connection.

@@ -1,0 +1,1 @@
+New app icon. Release builds can now be compiled without a private signing key.
