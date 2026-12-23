@@ -1,0 +1,6 @@
+.gradle/
+.avd/
+build/
+app/build/
+local.properties
+release-signing/

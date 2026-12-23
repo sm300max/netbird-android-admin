@@ -1,0 +1,28 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'io.github.netbirdadmin'
+    compileSdk 35
+    buildToolsVersion '35.0.0'
+    defaultConfig { applicationId 'io.github.netbirdadmin'; minSdk 26; targetSdk 34; versionCode 14; versionName '1.0.12' }
+    signingConfigs {
+        release {
+            def keyFile = rootProject.file('release-signing/netbird-admin.p12')
+            def passwordFile = rootProject.file('release-signing/password')
+            if (keyFile.exists() && passwordFile.exists()) {
+                storeFile keyFile
+                storePassword passwordFile.text.trim()
+                keyAlias 'netbird-admin'
+                keyPassword passwordFile.text.trim()
+                storeType 'PKCS12'
+            }
+        }
+    }
+    buildTypes { release { signingConfig signingConfigs.release } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+
+android.applicationVariants.all { variant ->
+    if (variant.buildType.name == 'release') {
+        variant.outputs.all { outputFileName = "NetBird-Admin-v${variant.versionName}.apk" }
+    }
+}
